@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/Pranav8806/DSA/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/Pranav8806/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Pranav8806/DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Pranav8806/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Pranav8806/DSA/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Pranav8806/DSA/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Pranav8806/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Pranav8806/DSA/tree/master/0226-invert-binary-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/Pranav8806/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Pranav8806/DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Pranav8806/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Pranav8806/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Pranav8806/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Pranav8806/DSA/tree/master/1020-number-of-enclaves) |
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Pranav8806/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Pranav8806/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Pranav8806/DSA/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Pranav8806/DSA/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Pranav8806/DSA/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Pranav8806/DSA/tree/master/1267-count-servers-that-communicate) |
 ## Counting Sort
@@ -628,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Pranav8806/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Pranav8806/DSA/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/Pranav8806/DSA/tree/master/0547-number-of-provinces) |
 | [1791-find-center-of-star-graph](https://github.com/Pranav8806/DSA/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Pranav8806/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Topological Sort
