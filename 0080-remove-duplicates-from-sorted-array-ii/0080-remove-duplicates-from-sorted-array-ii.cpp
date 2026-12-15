@@ -10,7 +10,7 @@ public:
             if(nums[j]==nums[j-1]) {
                 cnt++;
             }
-            else if(cnt>2 ||nums[j]!=nums[j-1]){
+            else if(nums[j]!=nums[j-1]){
                 cnt=1;
             }
             if(cnt<=2){
