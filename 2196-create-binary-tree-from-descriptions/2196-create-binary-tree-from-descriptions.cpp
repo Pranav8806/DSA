@@ -30,14 +30,8 @@ public:
         if(left.count(root)){
             node->left=construct_tree(left[root]);
         }
-        if(!left.count(root)){
-            node->left=NULL;
-        }
         if(right.count(root)){
             node->right=construct_tree(right[root]);
-        }
-        if(!right.count(root)){
-            node->right=NULL;
         }
     return node;
     }
