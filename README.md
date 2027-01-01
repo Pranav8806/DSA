@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Pranav8806/DSA/tree/master/0162-find-peak-element) |
 | [0173-binary-search-tree-iterator](https://github.com/Pranav8806/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0209-minimum-size-subarray-sum](https://github.com/Pranav8806/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Pranav8806/DSA/tree/master/0278-first-bad-version) |
 | [0538-convert-bst-to-greater-tree](https://github.com/Pranav8806/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Pranav8806/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0713-subarray-product-less-than-k](https://github.com/Pranav8806/DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -833,4 +834,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Pranav8806/DSA/tree/master/0127-word-ladder) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pranav8806/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
