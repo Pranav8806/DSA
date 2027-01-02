@@ -1,22 +1,15 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        set<int>st;
-        for(int i=0;i<s.length();i++){
-            if(isdigit(s[i])){
-                st.insert(s[i]-'0');
-            }
-        }
-        if(st.size()==1) return -1;
         int mx1=-1;
         int mx2=-1;
-        for(auto it :st){
-            if(it>mx1) {
+        for(auto it :s){
+            if(isdigit(it) && (it-'0')>mx1) {
                 mx2=mx1;
-                mx1=it;
+                mx1=it-'0';
             }
-            else if(it>mx2) {
-                mx2=it;
+            else if(isdigit(it)&&(it-'0') < mx1 && (it-'0')>mx2) {
+                mx2=it-'0';
             }
         }
     return mx2;
